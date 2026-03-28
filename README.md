@@ -1,22 +1,18 @@
-# Hi there 👋, I'm [Your Name]
+# Hi there 👋, I'm Shailesh Kumar Yadav
 
 ### 🚀 About Me
-- 💻 I’m a passionate developer
-- 🌱 Currently learning: [Your Tech Stack / Skills]
-- 🔭 Working on: [Your Current Project]
-- 👯 Looking to collaborate on: Open Source / Interesting Projects
-- 💬 Ask me about: [Your Expertise]
-- 📫 How to reach me: [Email / LinkedIn]
-- ⚡ Fun fact: [Something cool about you]
+- 💻 I’m a passionate developer  
+- 🌱 Currently learning: MERN Stack & Data Structures (DSA)  
+- 🔭 Working on: Currently exploring and building skills  
 
 ---
 
 ### 🛠️ Tech Stack
-- Languages: [JavaScript, Python, C++, etc.]
-- Frontend: [React, HTML, CSS, Tailwind]
-- Backend: [Node.js, Express, Django]
-- Database: [MongoDB, MySQL]
-- Tools: [Git, Docker, VS Code]
+- Languages: Java, JavaScript  
+- Frontend: HTML, CSS, Bootstrap, Tailwind, React  
+- Backend: Node.js, Express (Learning)  
+- Database: MySQL, DBMS  
+- Tools: Git, GitHub, VS Code  
 
 ---
 
@@ -31,15 +27,10 @@
 ---
 
 ### 🌐 Connect with Me
-- LinkedIn: [Your LinkedIn URL]
-- Portfolio: [Your Website]
-- Twitter: [Your Twitter]
+- 📧 Email: Shailesh72095@gmail.com  
+- 💼 LinkedIn: https://share.google/F31aF4AFA8Swu69fH  
+- 📱 Instagram: https://instagram.com/Sky61605  
 
----
-
-### ⭐ Featured Projects
-- 🚀 [Project Name](https://github.com/YOUR_USERNAME/PROJECT_NAME)
-- 💡 [Another Project](https://github.com/YOUR_USERNAME/PROJECT_NAME)
 
 ---
 
